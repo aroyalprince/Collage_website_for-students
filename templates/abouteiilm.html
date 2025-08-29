@@ -1,0 +1,139 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About EIILM</title>
+    <link rel="stylesheet" href="{% static 'abouteiilm.css' %}">
+    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/png">
+</head>
+<body>
+
+<header>
+    <div class="notice-box">
+        <p>Note : This Website is only for Students of EIILM</p>
+    </div>
+    <div class="logo-box">
+        <div class="logo border"></div>
+    </div>
+    <div class="nav-bar">
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'gallery' %}">Gallary</a>
+        <a href="{% url 'syllabus' %}">Syllabus</a>
+        <a href="{% url 'cv' %}">Resume Maker</a>
+        <a href="{% url 'complain' %}">Complaint Box</a>
+        <a href="{% url 'about' %}">About EIILM</a>
+        <a href="{% url 'dev' %}"> About Developer</a>
+    </div>
+</header>
+
+<section class="bigcontainer" id="overview">
+    <div class="pagecontainer">
+        <div class="row">
+            <div class="row1">
+                <div class="contentrow">
+                    <div class="title">
+                        <h2>Overview</h2>
+                    </div>
+                    <p class="lead">
+                        Eastern Institute for Integrated Learning in Management (EIILM), Kolkata, founded in 1995, was established with 
+                        an aim to develop human potential in this ever-changing world, because ‘change is the only constant.’ 
+                        Its glorious journey made the institution a highly accepted name in all the business sectors in India. 
+                        Corporate houses of both National and International repute rely on EIILM-Kolkata for promising candidates.
+                        <br><br>
+                        Over the years, EIILM-Kolkata has acquired the reputation of an esteemed institution for knowledge creation. 
+                        Faculty members conduct regular classes and workshops to acquaint the students with sound business theories and their practical applications.
+                        The institute has been successful in nurturing students and making them corporate ready.
+                    </p>
+                </div>
+                <div class="imagerow"></div>
+            </div>
+
+            <p class="lead1">
+                EIILM-Kolkata believes in the principle of 360° development of students by helping them to become self-reliant in the corporate world. 
+                Regular training sessions help them acquire lucrative positions in some of the best companies including a few of the Fortune 500s. 
+                This has led EIILM-Kolkata to the path of recognition with numerous awards of excellence. To list a few:
+            </p>
+
+            <ul class="list">
+                <li>1st in Top Eminent B-Schools of Super Excellence in India: by CSR GHRDC B-School Survey of India, 2020</li>
+                <li>“Best Placement among B-Schools” Education Excellence Award presented by ZEE 24 Ghanta, 2020</li>
+                <li>Featured in “Dun & Bradstreet” Leading Business Schools of India, 2019</li>
+            </ul>
+
+            <div class="row2">
+                <div class="img2"></div>
+                <div class="contentrow">
+                    <p class="lead">
+                        EIILM-Kolkata has multiple collaborations with international universities. 
+                        The Institute signed an MOU with Mingdao University (Taiwan), Rajamangala University of Technology, Krungthep (Thailand), Pathumthani University (Thailand),
+                        Universitas Pancasakti Tegal (Indonesia), Universal Business School Sydney (UBSS),
+                        Suan Dusit University (Thailand), Thai Global Business Administration Technological College (TGBC) Thailand and Universitas IVET, Indonesia. 
+                        These collaborations facilitate student and faculty exchange programs and promote Academia-Industry interaction.
+                    </p>                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="foot-panel1">
+        Back to Top
+    </div>
+    <div class="foot-panel2">
+        <ul>
+            <p>Get to Know about Us</p>
+            <a href="https://eiilm.co.in/">Official website</a>
+            <a>Campus</a>
+            <a href="{% static 'abouteiilm.html' %}">About College</a>
+            <a>Affiliated Universities</a>
+        </ul>
+
+        <ul>
+            <p>Programs</p>
+            <a>MBA</a> 
+            <a>BBA</a>
+            <a>BBA in Business Analytics</a>
+            <a>BBA in Hospital Management</a>
+            <a>BBA in Media Management</a>
+            <a>BCA</a>
+            <a>B.Sc in Hospitality and Hotel Administration</a>
+            <a>Certificate & Diploma Course</a>
+        </ul>
+
+        <ul>
+            <p>Outreach</p>
+            <a>Collaborations</a>
+            <a>The Confluence – Industry & Academia</a>
+            <a>Lens of SMEs</a>
+            <a>International Seminars</a>
+            <a>Connect With Us</a>
+        </ul>
+
+        <ul>
+            <p>Quick Links</p>
+            <a>Contact Us</a>
+            <a>Webinars/Events</a>
+            <a href="{% static 'gallary.html' %}">Gallery</a>
+            <a>Blog</a>
+        </ul>
+    </div>
+
+    <div class="foot-panel3">
+        <div class="elogo"></div>
+    </div>
+
+    <div class="foot-panel4">
+        <div class="pages">
+            <a>Privacy Notice</a>
+        </div>
+        <div class="copyryt">
+            Copyright © 2025 EIILM Students Team. All Rights Reserved
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

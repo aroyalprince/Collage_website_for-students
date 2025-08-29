@@ -1,0 +1,127 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIILM</title>
+
+    <!-- Font Awesome (external, so left unchanged) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="{% static 'web.css' %}">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/png">
+
+    <!-- JavaScript -->
+    <script src="{% static 'web.js' %}"></script>
+</head>
+<body>
+    <header>
+        <div class="notice-box">
+            <p>Note : This Website is only for Students of EIILM</p>
+        </div>
+        <div class="logo-box">
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+            <div class="logo border"></div>
+        </div>
+        <div class="nav-bar">
+            <div class="navbar">
+                <a href="{% url 'home' %}">Home</a>
+                <a href="{% url 'gallery' %}">Gallary</a>
+                <a href="{% url 'syllabus' %}">Syllabus</a>
+                <a href="{% url 'cv' %}">Resume Maker</a>
+                <a href="{% url 'complain' %}">Complaint Box</a>
+                <a href="{% url 'about' %}">About EIILM</a>
+                <a href="{% url 'dev' %}"> About Developer</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-box">
+        <div class="scroll-text">
+            <div class="arrow">
+                <div class="box"></div>
+                <div class="triangle"></div>
+                <marquee class="marquee">WELCOME TO EIILM - KOLKATA</marquee>
+            </div>
+        </div>
+        <div class="content"></div>
+    </div>
+
+    <div class="box-area">
+        <div class="box1 block">
+            <div class="box-content">
+                <h2>Campus DN9 Salt-lake (Sector V)</h2><br><br>
+                <p>EIILM-Kolkata new campus at DN 9, Sector 5, Salt Lake.</p>
+                <a href="https://eiilm.co.in/about-us/campus/">See more</a>
+                <div class="box-image" style="background-image: url('{% static 'dn9.jpg' %}')";></div>
+            </div>
+        </div>
+
+        <div class="box2 block">
+            <div class="box-content">
+                <h2>Campus DN14 Salt-lake (Sector V)</h2><br><br>
+                <p>This Campus is situated in the Electronics City of Salt Lake, Sector-V in College More area. 
+                   This campus is also well connected to different parts of Kolkata and is easily accessible by all modes of transport.</p>
+                <a href="https://eiilm.co.in/about-us/campus/">See more</a>
+                <div class="box-image" style="background-image: url('{% static 'dn14.jpg' %}')";></div>
+            </div>
+        </div>
+
+        <div class="box3 block">
+            <div class="box-content">
+                <h2>Campus 6, Waterloo Street</h2><br><br>
+                <p>The Campus at Waterloo Street is the main campus and is the Head Office of EIILM-Kolkata. 
+                It is situated in the heart of the city well connected with all modes of transport.</p>
+                <a href="https://eiilm.co.in/about-us/campus/">See more</a>
+                <div class="box-image" style="background-image: url('{% static 'water.jpg' %}')";></div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know about Us</p>
+                <a href="https://eiilm.co.in/">Official website</a>
+                <a href="https://eiilm.co.in/about-us/campus/">Campus</a>
+                <a href="abouteiilm.html">About College</a>
+                <a>Affiliated Universities</a>
+                <a href="https://eiilm.co.in/about-us/chairman-and-director/">Chairman and Director</a>
+            </ul>
+            <ul>
+                <p>Programs</p>
+                <a>MBA</a><a>BBA</a><a>BBA in Business Analytics</a><a>BBA in Hospital Management</a>
+                <a>BBA In Media Management</a><a>BCA</a><a>B.Sc in Hospitality and Hotel Administration</a><a>Certificate & Diploma Course</a>
+            </ul>
+            <ul>
+                <p>Outreach</p>
+                <a>Collaborations</a><a>The Confluence - Industry & Academia</a><a>Lens of SMEs</a><a>International Seminars</a><a>Connect With Us</a>
+            </ul>
+            <ul>
+                <p>Quick Links</p>
+                <a>Contact Us</a><a>Webinars/Events</a><a href="gallary.html">Gallery</a><a>Blog</a>
+            </ul>
+        </div>
+
+        <div class="foot-panel3"><div class="elogo"></div></div>
+        <div class="foot-panel4">
+            <div class="pages"><a>Privacy Notice</a></div>
+            <div class="copyryt">Copyright © 2025 EIILM Students Team. All Rights Reserved</div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.navbar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

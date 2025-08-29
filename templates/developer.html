@@ -1,0 +1,118 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Developer</title>
+    <link rel="stylesheet" href="{% static 'developer.css' %}">
+    <link rel="icon" href="{% static 'images/favicon.ico' %}" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="notice-box">
+            <p>Note : This Website is only for Students of EIILM</p>
+        </div>
+        <div class="logo-box">
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+            <div class="logo border">       
+                
+            </div>
+        </div>
+        <div class="nav-bar" id="sidebar">
+            <nav class="navbar">
+                <a href="{% url 'home' %}">Home</a>
+                <a href="{% url 'gallery' %}">Gallery</a>
+                <a href="{% url 'syllabus' %}">Syllabus</a>
+                <a href="{% url 'complain' %}">Complaint Box</a>
+                <a href="{% url 'about' %}">About EIILM</a>
+                <a href="{% url 'dev' %}">About Developer</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bigcontainer">
+        <div class="content">
+            <div class="row">
+                <div class="title"><h2>About Developer</h2></div>
+                <div class="title2">Developer</div>
+                <div class="box1">
+                    <p class="para">
+                        My name is Prince Kumar Pandit. I am pursuing B.Computer Applications from EIILM-Kolkata (2023–2027).<br><br>
+                        Growing up in a busy town, I was surrounded by a world full of possibilities.<br>
+                        My unique approach lies in combining technical expertise with a deep understanding of human behavior.<br>
+                        I believe that technology should not only be functional but should also enhance people's lives in meaningful ways.<br>
+                        Integrity, innovation, and empathy are the core values that guide my work. I strive to create products that are not only cutting-edge but also ethical and responsible.<br>
+                        I envision a future where technology is used to solve the world's biggest challenges.<br>
+                        My goal is to build a company that not only succeeds financially but also makes a positive impact on society.<br>
+                    </p>
+                    <div class="prince">
+                        <!-- Optional profile image -->
+                        <!-- <img src="{% static 'images/prince.jpg' %}" alt="Prince Kumar Pandit" class="profile-image"> -->
+                    </div>
+                </div>
+                <div class="sin">PRINCE KUMAR PANDIT</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know about Us</p>
+                <a href="https://eiilm.co.in/">Official website</a>
+                <a>Campus</a>
+                <a href="{% url 'about' %}">About College</a>
+                <a>Affiliated Universities</a>
+            </ul>
+            <ul>
+                <p>Programs</p>
+                <a>MBA</a>
+                <a>BBA</a>
+                <a>BBA in Business Analytics</a>
+                <a>BBA in Hospital Management</a>
+                <a>BBA in Media Management</a>
+                <a>BCA</a>
+                <a>B.Sc in Hospitality and Hotel Administration</a>
+                <a>Certificate & Diploma Course</a>
+            </ul>
+            <ul>
+                <p>Outreach</p>
+                <a>Collaborations</a>
+                <a>The Confluence – Industry & Academia</a>
+                <a>Lens of SMEs</a>
+                <a>International Seminars</a>
+                <a>Connect With Us</a>
+            </ul>
+            <ul>
+                <p>Quick Links</p>
+                <a>Contact Us</a>
+                <a>Webinars/Events</a>
+                <a href="{% url 'gallery' %}">Gallery</a>
+                <a>Blog</a>
+            </ul>
+        </div>
+        <div class="foot-panel3">
+            <div class="elogo">
+                <!-- Optional footer logo -->
+                <!-- <img src="{% static 'images/footer-logo.png' %}" alt="EIILM"> -->
+            </div>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Privacy Notice</a>
+            </div>
+            <div class="copyryt">
+                Copyright © 2025 EIILM Students Team. All Rights Reserved
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.navbar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

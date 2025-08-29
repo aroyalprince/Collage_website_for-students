@@ -1,0 +1,29 @@
+
+    /* Hide input boxes while keeping text visible */
+    input, textarea {
+        background: transparent;
+        border: none;
+        outline: none;
+        width: 100%;
+    }
+    textarea {
+        resize: none;
+    }
+
+    #generatePDF {
+        display: block; /* Visible on webpage */
+    }
+    
+    @media print {
+        #generatePDF {
+            display: none; 
+        }
+    }
+
+    #resumeContainer{
+        border: 5px solid rgb(18, 24, 32);
+    }
+
+  
+
+   

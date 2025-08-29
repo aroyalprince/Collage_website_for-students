@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="register.css">
+  
+</head>
+<body>
+  <div class="container">
+    <h2>Student Registration Form</h2>
+    <form  method="post" action="connect.php">
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" name="firstName" required>
+
+      <label for="middleName">Middle Name:</label>
+      <input type="text" id="middleName" name="middleName">
+
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName" required>
+ <div class="sex">
+      <label for="gender">Gender:</label>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+ </div>
+      <label for="email">Email ID:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phoneNumber">Phone Number:</label>
+      <input type="text" id="phoneNumber" name="phoneNumber" required>
+
+      <label for="course">Course:</label>
+      <select id="course" name="course" required>
+        <option value="">Select Course</option>
+        <option value="B.Hospital Managment">B.Hospital Managment</option>
+        <option value="B.Computer Applications">B.Computer Applications</option>
+        <option value="B.Business Administration">B.Business Administration</option>
+        <option value="H&H Managment">H&H Managment</option>
+        <option value="B.Media Managment">B.Media Managment</option>
+        </select>
+      <label for="semester">semester</label>
+      <select id="semester" name="semester" required>
+        <option value="">Select semester</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+      </select>
+            <label for="setUsername">Set Username:</label>
+      <input type="text" id="setUsername" name="setUsername" required>
+
+      <label for="setPassword">Set Password:</label>
+      <input type="password" id="setPassword" name="setPassword" required>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>

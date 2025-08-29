@@ -1,0 +1,196 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", Arial;
+}
+
+a{
+    text-decoration: none;
+}
+
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}   
+
+.notice-box{
+    height: 25px;
+    width: 100%;
+    background-color: #384540;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-box{
+    height: 80px;
+    width: 100%;
+    background-color: #1A3636;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.logo{
+    
+    background-image: url("https://eiilm.co.in/wp-content/themes/eiilm/images/logo-full.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 55px;
+    width: 250px;
+}
+
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border:1.5px solid white;
+}
+
+.nav-bar{
+    height: 30px;
+    width: 100%;
+    background-color: #677D6A;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+body{
+    background-image: url(clg.jpeg);
+    background-size:cover;
+    background-repeat: no-repeat;
+background-color: rgb(121, 118, 118);
+}
+
+.loginbox{
+    height: 150px;
+    width: 200px;
+   justify-content: center;
+   text-align: center;
+   margin-left: 60px;
+
+}
+
+.loginbox h1{
+        margin-top: 20px;
+        margin-bottom: 20px;
+        font-size: 3rem;
+
+}
+
+
+.box{
+height: 350px;
+width: 300px;
+ justify-content: center;
+margin-top: 200px;
+margin-left: 500px;
+background-color: rgba(255, 255, 255 , 0.7);
+border-radius: 10%;
+
+}
+    
+    
+.remember-forgot{
+    display: flex ;
+    
+}
+
+.remember-forgot a {
+   
+    margin-left: 50px;
+}
+
+.btn{
+    border: 1px solid black;
+    background-color: rgb(94, 145, 115);
+        height: 40px;
+        width: 100px;
+        border-radius: 20%;
+        justify-content: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+       margin-left: 30%;
+}
+
+/** footer **/
+
+footer{
+    margin-top: 20px;
+}
+
+.foot-panel1{
+    background-color: #384540;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+
+}
+
+.foot-panel2{
+    background-color: #1A3636;
+    color: white;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul{
+    margin-top: 25px;
+}
+
+ul a{
+    display: block;
+    font-size: 0.80rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-panel3{
+    background-color: #1A3636;
+    border-top: 1.4px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.elogo{
+    background-image: url("https://eiilm.co.in/wp-content/themes/eiilm/images/logo-full.svg");
+    background-size: cover;
+    height: 50px;
+    width: 50px;
+}
+.foot-panel4{
+    background-color: rgb(24, 38, 23);
+    color: white;
+    height: 100px;
+
+}
+
+.pages{
+    font-size: 0.7rem;
+    text-align: center;
+    padding-top: 25px;
+
+}
+
+.copyryt{
+    padding-top: 5px;
+    font-size: 0.6rem;
+    text-align: center;
+}
+.nav-bar a {
+    color: white;
+}

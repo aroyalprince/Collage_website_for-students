@@ -1,0 +1,139 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <link rel="stylesheet" href="{% static 'gallary.css' %}">
+    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="notice-box">
+            <p>Note : This Website is only for Students of EIILM</p>
+        </div>
+        <div class="logo-box">
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+            <div class="logo border"></div>
+        </div>
+        <div class="nav-bar">
+            <div class="navbar">
+                <a href="{% url 'home' %}">Home</a>
+                <a href="{% url 'gallery' %}">Gallary</a>
+                <a href="{% url 'syllabus' %}">Syllabus</a>
+                <a href="{% url 'cv' %}">Resume Maker</a>
+                <a href="{% url 'complain' %}">Complaint Box</a>
+                <a href="{% url 'about' %}">About EIILM</a>
+                <a href="{% url 'dev' %}"> About Developer</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="head">
+        <h1>Display Room</h1>
+    </div>
+
+    <div class="group"></div>
+
+    <div class="video">
+        <video width="auto" height="auto" controls>
+            <source src="{% static 'freshers1.mp4' %}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="container">
+        <div class="pic1"></div>
+        <div class="pic2"></div>
+        <div class="pic3"></div>
+    </div>
+    <div class="container2">
+        <div class="pic4"></div>
+        <div class="pic5"></div>
+        <div class="pic6"></div>
+    </div>
+    <div class="container3">
+        <div class="pic7"></div>
+        <div class="pic8"></div>
+        <div class="pic9"></div>
+    </div>
+    <div class="container4">
+        <div class="pic10"></div>
+        <div class="pic11"></div>
+    </div>
+    <div class="container5">
+        <div class="pic12"></div>
+        <div class="pic13"></div>
+    </div>
+    <div class="container6">
+        <div class="pic14"></div>
+        <div class="pic15"></div>
+    </div>
+    <div class="container7">
+        <div class="pic16"></div>
+        <div class="pic17"></div>
+    </div>
+    <div class="container8">
+        <div class="pic16"></div>
+        <div class="pic17"></div>
+    </div>
+
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know about Us</p>
+                <a href="https://eiilm.co.in/">Official website</a>
+                <a>Campus</a>
+                <a href="{% static 'abouteiilm.html' %}">About College</a>
+                <a>Affiliated Universities</a>
+            </ul>
+            <ul>
+                <p>Programs</p>
+                <a>MBA</a>
+                <a>BBA</a>
+                <a>BBA in Business Analytics</a>
+                <a>BBA in Hospital Management</a>
+                <a>BBA In Media Management</a>
+                <a>BCA</a>
+                <a>B.Sc in Hospitality and Hotel Administration</a>
+                <a>Certificate & Diploma Course</a>
+            </ul>
+            <ul>
+                <p>Outreach</p>
+                <a>Collaborations</a>
+                <a>The Confluence – Industry & Academia</a>
+                <a>Lens of SMEs</a>
+                <a>International Seminars</a>
+                <a>Connect With Us</a>
+            </ul>
+            <ul>
+                <p>Quick Links</p>
+                <a>Contact Us</a>
+                <a>Webinars/Events</a>
+                <a href="{% static 'gallary.html' %}">Gallery</a>
+                <a>Blog</a>
+            </ul>
+        </div>
+        <div class="foot-panel3">
+            <div class="elogo"></div>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Privacy Notice</a>
+            </div>
+            <div class="copyryt">
+                Copyright © 2025 EIILM Students Team. All Rights Reserved
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.navbar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

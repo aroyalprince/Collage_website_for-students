@@ -1,0 +1,590 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.notice-box{
+    height: 25px;
+    width: 100%;
+    background-color: #384540;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-box{
+    height: 80px;
+    width: 100%;
+    background-color: #1A3636;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.logo{
+    
+    background-image: url("https://eiilm.co.in/wp-content/themes/eiilm/images/logo-full.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 55px;
+    width: 250px;
+}
+
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border:1.5px solid white;
+}
+
+.navbar{
+    height: 30px;
+    width: 100%;
+    background-color: #677D6A;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(137, 149, 143);
+}
+
+.head{
+    text-align: center;
+    padding: 50px 0;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.video{
+    
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding: 30px;
+    height: 400.500px;
+    width: 250.891px;
+    background-color: rgb(107, 124, 107);
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-left: 37%;
+
+
+}
+
+.group{
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding: 30px;
+    height: 390.500px;
+    width: 600.891px;
+    background-color: rgb(107, 124, 107);
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-left: 24%;
+    margin-right: 15%;
+    background-image: url(reg.jpeg);
+    background-size: cover;
+    
+}
+.container{
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+
+.pic1{
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic1.jpeg);
+    background-size: cover;
+}
+
+.pic2{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic2.jpg);
+    background-size: contain;
+}
+
+.pic3{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic3.jpg);
+    background-size: cover;
+}
+
+.container2{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+
+.pic4{
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(img1\ 2.jpeg);
+    background-size: cover;
+}
+
+.pic5{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(img2\ 2.jpeg);
+    background-size: cover;
+}
+
+.pic6{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(img4\ 2.jpeg);
+    background-size: cover;
+}
+
+.container3{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+
+.pic7{
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic7.jpeg);
+    background-size: cover;
+}
+
+.pic8{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic8.jpeg);
+    background-size: cover;
+}
+
+.pic9{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic9.jpeg);
+    background-size: cover;
+
+}
+
+.container4{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+.pic10{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic10.jpeg);
+    background-size: cover;
+}
+
+.pic11{
+    /*margin-top: 30px;*/
+    height: 390.500px;
+    width: 600.891px;
+    background-image: url(pic11.jpeg);
+    background-size: cover;
+}
+
+.container5{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+.pic12{
+    /*margin-top: 30px;*/
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic14.webp);
+    background-size: cover;
+}
+
+.pic13{
+    /*margin-top: 30px;*/
+    height: 390.500px;
+    width: 600.891px;
+    background-image: url(pic13.jpeg);
+    background-size: cover;
+}
+
+.container6{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+
+.pic14{
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(pic12.jpeg);
+    background-size: cover;
+}
+
+
+.pic15{
+    /*margin-top: 30px;*/
+    height: 390.500px;
+    width: 600.891px;
+    background-image: url(pic14.jpeg);
+    background-size: cover;
+}
+
+.container7{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+
+.pic16{
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(img16.jpeg);
+    background-size: cover;
+}
+
+
+.pic17{
+    /*margin-top: 30px;*/
+    height: 390.500px;
+    width: 600.891px;
+    background-image: url(img17.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.container8{
+    margin-top: 1%;
+    margin-left: 15%;
+   padding: 30px;
+   height: 400.500px;
+   width: 900.891px;
+   background-color: rgb(107, 124, 107);
+   display: flex;
+   box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.7);
+   justify-content: space-evenly;     
+}
+
+.pic18{
+    height: 400.500px;
+    width: 250.891px;
+    background-image: url(img19.jpeg);
+    background-size: cover;
+}
+
+
+.pic19{
+    /*margin-top: 30px;*/
+    height: 390.500px;
+    width: 600.891px;
+    background-image: url(img19.jpeg);
+    background-size: cover;
+   
+}
+
+
+footer{
+    margin-top: 20px;
+}
+
+.foot-panel1{
+    background-color: #384540;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+
+}
+
+.foot-panel2{
+    background-color: #1A3636;
+    color: white;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul{
+    margin-top: 25px;
+}
+
+ul a{
+    display: block;
+    font-size: 0.80rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-panel3{
+    background-color: #1A3636;
+    border-top: 1.4px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.elogo{
+    background-image: url("https://eiilm.co.in/wp-content/themes/eiilm/images/logo-full.svg");
+    background-size: cover;
+    height: 50px;
+    width: 50px;
+}
+.foot-panel4{
+    background-color: rgb(24, 38, 23);
+    color: white;
+    height: 100px;
+
+}
+
+.pages{
+    font-size: 0.7rem;
+    text-align: center;
+    padding-top: 25px;
+
+}
+
+.copyryt{
+    padding-top: 5px;
+    font-size: 0.6rem;
+    text-align: center;
+}
+.nav-bar a {
+    color: white;
+}
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    padding: 14px;
+  }
+
+
+  @media (max-width: 995px) {
+    .hamburger {
+      display: block;
+      width: 40px;
+      height: 40px;
+      position: relative;
+      right: 14rem;
+      background-color: #1A3636; /* match nav background */
+    }
+  
+    .navbar {
+      display: none;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+    }
+  
+    .navbar.active {
+      display: flex;
+    }
+  
+    .navbar a {
+      width: 100%;
+      padding: 12px 20px;
+      
+    }
+   body{
+    width: 800px;
+   }
+  .group{
+    width: 300px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 30px;
+    }
+
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container2{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container3{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container4{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container5{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container6{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container7{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    left: 5rem;
+}
+
+.container8{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 60rem;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    position: relative;
+    left: 5rem;
+}
+
+
+
+  }
